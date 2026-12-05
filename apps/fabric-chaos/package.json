@@ -1,0 +1,17 @@
+{
+  "name": "@streambridge/fabric-chaos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@streambridge/core": "*",
+    "@streambridge/ports": "*",
+    "@streambridge/pipe-engine": "*",
+    "@streambridge/storage-offline": "*",
+    "@streambridge/client": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node --experimental-strip-types src/chaos-runner.ts"
+  }
+}

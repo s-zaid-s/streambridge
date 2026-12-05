@@ -1,0 +1,14 @@
+{
+  "name": "@streambridge/pipe-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@streambridge/core": "*",
+    "@streambridge/ports": "*",
+    "@streambridge/kinesis-engine": "*",
+    "@streambridge/eventbridge-engine": "*"
+  },
+  "scripts": { "build": "tsc -b" }
+}

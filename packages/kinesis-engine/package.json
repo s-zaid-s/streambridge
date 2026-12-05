@@ -1,0 +1,9 @@
+{
+  "name": "@streambridge/kinesis-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": { "@streambridge/core": "*", "@streambridge/ports": "*" },
+  "scripts": { "build": "tsc -b" }
+}

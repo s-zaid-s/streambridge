@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/ports" },
+    { "path": "packages/kinesis-engine" },
+    { "path": "packages/eventbridge-engine" },
+    { "path": "packages/pipe-engine" },
+    { "path": "packages/storage-offline" },
+    { "path": "packages/fabric-services" },
+    { "path": "packages/client" },
+    { "path": "apps/fabric-api" },
+    { "path": "apps/fabric-chaos" }
+  ]
+}

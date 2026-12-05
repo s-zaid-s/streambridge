@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../core" },
+    { "path": "../ports" },
+    { "path": "../kinesis-engine" },
+    { "path": "../eventbridge-engine" },
+    { "path": "../pipe-engine" }
+  ],
+  "include": ["src"]
+}
